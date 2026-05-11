@@ -1,0 +1,32 @@
+Quy ước về “vùng local”
+3 vùng: working directory, staging area và repository.
+Vùng local là vùng khi một thư mục chưa được khởi tạo git (chưa gõ lệnh git init). 
+Sau khi init, file sẽ di chuyển từ vùng local vào vùng working directory.
+
+Working directory → git add → Staging → git commit → Repository
+
+
+a. Tạo 3 file: file1, file2, file3
+
+- Working directory: file1, file2, file3
+- Staging area:chưa có
+- Repository: chưa có
+
+b. Chạy lệnh git init
+- Chỉ khởi tạo repository nhưng chưa commit
+
+c. Chạy lệnh: git commit -m " init project"
+- Không commit được vì chưa có file nào được add
+
+d.Chạy lệnh: git add file1
+- Working directory: file2, file3
+- Staging area: file1
+- Repository: chưa có 
+
+e. Chạy lệnh: git commit -m "add file1”
+- Working directory: file2, file3
+- Staging area: rỗng 
+- Repository: file1
+
+f. Chạy lệnh: git commit -m "add file”
+- Commit không thành công 

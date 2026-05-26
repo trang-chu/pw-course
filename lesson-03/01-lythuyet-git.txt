@@ -1,0 +1,4 @@
+git commit: dùng để sửa commit cuối cùng
+git commit --amend -m<message>: thay đổi commit message mới nhất
+git restore --staged <file>: đưa 1 file cụ thể từ stagging area về lại working area 
+git reset HEAD~1.: đưa nội dung commit cuối về stagging.
